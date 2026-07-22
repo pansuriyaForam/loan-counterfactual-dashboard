@@ -1,1 +1,2 @@
 # loan-counterfactual-dashboard
+Building a credit risk model using anonymized Indian banking and CIBIL data containing 51k applicants. The system predicts approval probability and generates counterfactual recommendations like reducing loan amount or improving credit utilization
