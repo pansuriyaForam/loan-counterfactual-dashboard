@@ -1,6 +1,7 @@
 data:
   external_data: data/raw/External_Cibil_Dataset.xlsx
   internal_data: data/raw/Internal_Bank_Dataset.xlsx
+  unseen_data: data/raw/Unseen_Dataset.xlsx
 
 target_column: Approved_Flag
 
